@@ -28,6 +28,7 @@
   <li><strong>Scan history (optional):</strong> if you sign in with an account, scan summaries and check results are stored in the developer's Supabase database so you can access your history across installations. You can disconnect at any time by deleting your account.</li>
   <li><strong>Email reports (optional):</strong> if you enable automatic email reports, scan results are sent via SMTP to the recipient addresses you configure.</li>
   <li><strong>Gmail audit (optional):</strong> when you connect a Gmail account, the application requests <strong>read-only</strong> access (message metadata and account settings such as forwarding rules and filters). The audit computes counts and configuration checks — it does <strong>not</strong> read, store or transmit the content of your emails, and it cannot send, delete or modify anything.</li>
+  <li><strong>Breach check (optional):</strong> during a Gmail audit, the connected account's <strong>email address only</strong> (never its contents, tokens or passwords) is sent to the XposedOrNot breach-database service (api.xposedornot.com) to check whether it appears in known data breaches. No other personal data is transmitted to that service.</li>
 </ul>
 
 <h2>Data we do not collect</h2>
